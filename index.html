@@ -81,7 +81,7 @@ const $=id=>document.getElementById(id);
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const monthNow=()=>today().slice(0,7);
 const fmt=n=>Number(n||0).toLocaleString('vi-VN',{maximumFractionDigits:3});
-const unit=()=>product==='honey'?'lít':'kg';
+const unit=()=>product==='honey'?'lít':'hộp';
 const tableNames=()=>product==='honey'?{combos:'honey_combos',orders:'honey_orders'}:{combos:'cacao_combos',orders:'cacao_orders'};
 const comboAmount=c=>Number(product==='honey'?c.liters_per_order:c.kg);
 const orderDate=o=>product==='honey'?o.sale_date:o.order_date;
